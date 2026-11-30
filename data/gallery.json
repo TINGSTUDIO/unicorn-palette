@@ -117,5 +117,47 @@
     "featured": true,
     "visible": true,
     "sort_order": 13
+  },
+  {
+    "title": "Floral & Princess Designs",
+    "image": "/assets/图片_20261101165952_102_1.jpg",
+    "category": "Floral & Princess Designs",
+    "description": " Roses princes",
+    "featured": true,
+    "visible": true,
+    "sort_order": 14
+  },
+  {
+    "title": "Floral & Princess Designs",
+    "image": "/assets/图片_20261101165943_95_1.jpg",
+    "category": "Floral & Princess Designs",
+    "description": "purple and blue",
+    "featured": true,
+    "visible": true,
+    "sort_order": 15
+  },
+  {
+    "service": "face-painting",
+    "title": "Characters & Animal Faces",
+    "image": "/assets/图片_20261101165949_100_1.jpg",
+    "category": "Characters & Animal Faces",
+    "description": "spiderman",
+    "featured": true,
+    "visible": true,
+    "sort_order": 11
+  },
+  {
+    "service": "face-painting",
+    "title": "Characters & Animal Faces",
+    "image": "/assets/图片_20261101165951_101_1.jpg",
+    "category": "Characters & Animal Faces",
+    "description": "spiderman with spider",
+    "featured": true,
+    "visible": true,
+    "sort_order": 17
+  },
+  {
+    "featured": false,
+    "visible": false
   }
 ]
