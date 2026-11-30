@@ -157,7 +157,13 @@
     "sort_order": 17
   },
   {
-    "featured": false,
-    "visible": false
+    "service": "face-painting",
+    "title": "Characters & Animal Faces",
+    "image": "/assets/图片_20261001101814_832_2.jpg",
+    "category": "Characters & Animal Faces",
+    "description": "Batman",
+    "featured": true,
+    "visible": true,
+    "sort_order": 18
   }
 ]
