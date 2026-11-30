@@ -152,8 +152,8 @@
     "image": "/assets/图片_20261101165951_101_1.jpg",
     "category": "Characters & Animal Faces",
     "description": "spiderman with spider",
-    "featured": false,
-    "visible": false,
+    "featured": true,
+    "visible": true,
     "sort_order": 17
   },
   {
